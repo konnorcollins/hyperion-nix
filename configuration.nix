@@ -72,9 +72,12 @@
   # Enable touchpad support (enabled default in most desktopManager).
   # services.libinput.enable = true;
 
+  programs.fish.enable = true;
+
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.lasquadra = {
     isNormalUser = true;
+    shell = pkgs.fish;
     extraGroups = [ "networkmanager" "wheel" ]; # Enable ‘sudo’ for the user.
     packages = with pkgs; [
       neofetch
@@ -89,6 +92,13 @@
     vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
     wget
     git
+
+    fish
+    fastfetch
+    starship
+    btop
+    jq
+    eza
     kitty
   ];
 
@@ -104,6 +114,8 @@
 
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
+  services.upower.enable = true;
+  services.power-profiles-daemon.enable = true;
 
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];

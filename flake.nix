@@ -36,7 +36,11 @@
             home-manager.backupFileExtension = "backup";
             home-manager.sharedModules = [ inputs.caelestia-shell.homeManagerModules.default  ];
             home-manager.users.lasquadra = {
-              imports = [ ./home.nix ./caelestia.nix];
+              imports = [ 
+                ./home.nix 
+                ./caelestia.nix
+                ./vscode.nix
+              ];
             };
           }
         ];
