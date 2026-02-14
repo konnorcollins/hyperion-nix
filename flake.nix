@@ -39,7 +39,6 @@
               imports = [ 
                 ./home.nix 
                 ./caelestia.nix
-                ./steam.nix
                 ./vscode.nix
               ];
             };
