@@ -22,7 +22,7 @@
   networking.networkmanager.enable = true;
 
   # Set your time zone.
-  time.timeZone = "America/Mountain";
+  time.timeZone = "America/Boise";
 
   # Configure network proxy if necessary
   # networking.proxy.default = "http://user:password@proxy:port/";
@@ -80,7 +80,7 @@
     shell = pkgs.fish;
     extraGroups = [ "networkmanager" "wheel" ]; # Enable ‘sudo’ for the user.
     packages = with pkgs; [
-      neofetch
+      discord
     ];
   };
 
@@ -99,6 +99,7 @@
     btop
     jq
     eza
+    foot
     kitty
   ];
 
