@@ -69,6 +69,7 @@
     wayland.enable = true;
   };
 
+
   # Enable touchpad support (enabled default in most desktopManager).
   # services.libinput.enable = true;
 
@@ -81,6 +82,8 @@
     extraGroups = [ "networkmanager" "wheel" ]; # Enable ‘sudo’ for the user.
     packages = with pkgs; [
       discord
+      deluge
+      lutris
     ];
   };
 
